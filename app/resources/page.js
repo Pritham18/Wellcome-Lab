@@ -2,7 +2,8 @@
 
 import { useState } from 'react'
 import Breadcrumbs from '@/components/Breadcrumbs'
-import { ExternalLink, Database, Home, CloudRain, Building, Heart, ChevronRight } from 'lucide-react'
+import { ExternalLink, Database, Home, CloudRain, Building, Heart, BookOpen } from 'lucide-react'
+import { iaqMaterials } from './iaq-booklet-data'
 
 // ===================================================================
 // STRUCTURED DATA — All content preserved exactly as source
@@ -354,6 +355,10 @@ const resourceData = [
     ],
   },
   {
+    ...iaqMaterials,
+    icon: BookOpen,
+  },
+  {
     id: 'climate-community-resilience',
     title: 'Climate & Community Resilience',
     icon: CloudRain,
@@ -579,6 +584,136 @@ function ResourceCard({ title, url, description, source }) {
   )
 }
 
+function BookletChapter({ blocks }) {
+  return (
+    <div
+      className="rounded-lg border px-5 py-5 md:px-7 md:py-6"
+      style={{ background: 'white', borderColor: 'rgba(12, 35, 64, 0.08)' }}
+    >
+      {blocks.map((block, idx) => {
+        if (block.h) {
+          return (
+            <h3
+              key={idx}
+              className={`text-lg font-semibold ${idx === 0 ? '' : 'mt-7'} mb-2`}
+              style={{ color: 'var(--brand)' }}
+            >
+              {block.h}
+            </h3>
+          )
+        }
+        if (block.sub) {
+          return (
+            <p
+              key={idx}
+              className="text-sm font-semibold uppercase tracking-wide mt-5 mb-2"
+              style={{ color: 'var(--text)' }}
+            >
+              {block.sub}
+            </p>
+          )
+        }
+        if (block.p) {
+          return (
+            <p key={idx} className="text-base leading-relaxed mb-3" style={{ color: 'var(--muted)' }}>
+              {block.p}
+            </p>
+          )
+        }
+        if (block.ol) {
+          return (
+            <ol
+              key={idx}
+              className="list-decimal pl-5 space-y-2 mb-3 text-base leading-relaxed"
+              style={{ color: 'var(--muted)' }}
+            >
+              {block.ol.map((item, i) => (
+                <li key={i}>{item}</li>
+              ))}
+            </ol>
+          )
+        }
+        if (block.list) {
+          return (
+            <ul
+              key={idx}
+              className="list-disc pl-5 space-y-2 mb-3 text-base leading-relaxed"
+              style={{ color: 'var(--muted)' }}
+            >
+              {block.list.map((item, i) => (
+                <li key={i}>{item}</li>
+              ))}
+            </ul>
+          )
+        }
+        if (block.checks) {
+          return (
+            <ul key={idx} className="list-none pl-0 space-y-2 mb-3">
+              {block.checks.map((item, i) => (
+                <li key={i} className="flex items-start gap-2.5 text-base leading-relaxed">
+                  <span className="mt-0.5 flex-shrink-0" style={{ color: 'var(--brand)' }} aria-hidden>
+                    ☐
+                  </span>
+                  <span style={{ color: 'var(--muted)' }}>{item}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+        if (block.box) {
+          return (
+            <div
+              key={idx}
+              className="my-5 rounded-lg px-4 py-4 md:px-5 md:py-5"
+              style={{ background: 'var(--surface)' }}
+            >
+              <p className="text-sm font-semibold mb-2" style={{ color: 'var(--text)' }}>
+                {block.box.title}
+              </p>
+              <div className="space-y-2">
+                {block.box.items.map((item, i) => (
+                  <p key={i} className="text-sm leading-relaxed" style={{ color: 'var(--muted)' }}>
+                    {typeof item === 'string' ? (
+                      item
+                    ) : (
+                      <>
+                        <strong style={{ color: 'var(--text)' }}>{item.label}.</strong> {item.text}
+                      </>
+                    )}
+                  </p>
+                ))}
+              </div>
+            </div>
+          )
+        }
+        if (block.links) {
+          return (
+            <div key={idx} className="mt-6">
+              <p
+                className="text-sm font-semibold uppercase tracking-wide mb-3"
+                style={{ color: 'var(--text)' }}
+              >
+                {block.links.title}
+              </p>
+              <div className="space-y-3">
+                {block.links.items.map((item, i) => (
+                  <ResourceCard
+                    key={i}
+                    title={item.title}
+                    url={item.url}
+                    description={item.description}
+                  />
+                ))}
+              </div>
+            </div>
+          )
+        }
+        return null
+      })}
+    </div>
+  )
+}
+
 function SubcategoryPill({ label, isActive, count, onClick }) {
   return (
     <button
@@ -625,7 +760,7 @@ export default function ResourcesPage() {
   }
 
   const totalResources = (section) =>
-    section.subcategories.reduce((sum, sub) => sum + sub.resources.length, 0)
+    section.subcategories.reduce((sum, sub) => sum + (sub.blocks ? 1 : sub.resources.length), 0)
 
   return (
     <div style={{ background: 'var(--bg)' }} className="bg-gradient-mesh">
@@ -776,7 +911,7 @@ export default function ResourcesPage() {
                         <SubcategoryPill
                           key={sub.id}
                           label={sub.label}
-                          count={sub.resources.length}
+                          count={sub.blocks ? 1 : sub.resources.length}
                           isActive={getActiveSubcategory(currentSection.id) === sub.id}
                           onClick={() => setSubcategory(currentSection.id, sub.id)}
                         />
@@ -804,8 +939,11 @@ export default function ResourcesPage() {
                           </p>
                         )}
 
+                        {/* Booklet content */}
+                        {sub.blocks && <BookletChapter blocks={sub.blocks} />}
+
                         {/* Resource Cards */}
-                        {sub.resources.length > 0 && (
+                        {sub.resources && sub.resources.length > 0 && (
                           <div className="space-y-3">
                             {sub.resources.map((resource, idx) => (
                               <div key={idx}>
