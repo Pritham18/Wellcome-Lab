@@ -73,84 +73,42 @@ const newsData = [
   {
     id: 25,
     category: 'Workshops / Seminars',
-    date: 'October 22–23, 2026',
-    title: 'Dr. Chien-fei Chen Discusses Rural Data Centers and Community Well-Being at the South Carolina Rural Health Conference',
-    preview: 'Dr. Chen joined the panel discussion “The Road Ahead: Rural Data Warehouses” at the South Carolina Department of Rural Health Annual Conference on October 22–23, 2026, in Spartanburg, South Carolina.',
-    bannerImage: '/images/news/rural-health-conference-panel-2026.jpg',
-    bannerAlt: 'Panelists standing in front of a screen at the South Carolina Rural Health Conference',
+    date: 'October 22, 2026',
+    title: 'Dr. Chien-fei Chen Joins Discussion on Data Centers and Rural Communities at the 29th Annual South Carolina Rural Health Conference',
+    preview: 'Dr. Chien-fei Chen joined the breakout panel “The Road Ahead: Rural Data Warehouses and Emerging Challenges” at the 29th Annual South Carolina Rural Health Conference in Spartanburg on October 22, 2026.',
+    bannerImage: '/images/news/rural-health-conference-panel-2026-2.jpg',
+    bannerAlt: 'Dr. Chien-fei Chen and fellow panelists seated at a table during the South Carolina Rural Health Conference',
     fullContent: (
       <>
         <p>
-          As artificial intelligence (AI), cloud computing, and digital technologies continue to expand across the United States, rural communities are increasingly finding themselves at the center of discussions about data center development and its long-term implications. To some communities, data centers represent opportunities to strengthen local infrastructure, attract investment, diversify rural economies, and participate in the growing digital economy. Others are raising important questions about energy and water consumption, land use, environmental impacts, noise, infrastructure capacity, and community well-being.
+          Dr. Chien-fei Chen, Professor of Sociology specializing in environmental sociology and Director of the Greater Resilience, Innovation and Transformation (GRIT) Lab at Clemson University, participated in the 29th Annual South Carolina Rural Health Conference in Spartanburg, South Carolina.
         </p>
         <p className="mt-3">
-          Those competing perspectives formed the basis of a panel discussion,{' '}
-          <em>&ldquo;The Road Ahead: Rural Data Warehouses,&rdquo;</em>{' '}
-          held during the South Carolina Department of Rural Health Annual Conference on October 22–23 in Spartanburg. The session brought together leaders from academia, industry, economic development, and community organizations to explore how rural communities can evaluate opportunities associated with data centers and AI-related infrastructure while addressing potential environmental and social challenges.
+          On Thursday, October 22, Dr. Chen joined the breakout panel,{' '}
+          <em>&ldquo;The Road Ahead: Rural Data Warehouses and Emerging Challenges,&rdquo;</em>{' '}
+          from 11:00 a.m. to noon. Moderated by Paola Gutierrez of the South Carolina Office of Rural Health, the session also featured Benny Middleton of DC BLOX and Ken Harvin of the South Carolina Association for Community Economic Development. The panelists shared their perspectives and responded to audience questions.
+        </p>
+
+        <div className="my-5 flex justify-center">
+          <div style={{ maxWidth: '520px' }}>
+            <img
+              src="/images/news/rural-health-conference-panel-2026-3.jpg"
+              alt="Panelists seated at the front of the room during the rural data warehouses session"
+              className="w-full rounded-lg"
+              style={{ border: '1px solid rgba(12, 35, 64, 0.1)' }}
+            />
+
+          </div>
+        </div>
+
+        <p className="mt-3">
+          Dr. Chen discussed her ongoing research on a framework of approximately 45 metrics for assessing the community impacts of data centers, including environmental conditions, health, economic opportunities, noise, and public perceptions. She emphasized the importance of trust, transparency, and access to local environmental and infrastructure data to help communities evaluate proposed developments.
         </p>
         <p className="mt-3">
-          The discussion was hosted by Paola A. Gutiérrez, Director of External Engagement for the South Carolina Department of Rural Health, and Ken Harvin, Rural Program Director for the South Carolina Association for Community Economic Development (SCACED). Panelists included Dr. Chien-fei Chen, Professor of Environmental Sociology at Clemson University, and Benny Middleton, Vice President of Channels and Strategic Alliances at DC BLOX.
-        </p>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Helping Rural Communities Make Informed Decisions
-        </h3>
-        <p>
-          A recurring theme throughout the discussion was that data centers are not a one-size-fits-all form of development. Facilities can vary substantially in their size, power demands, cooling technologies, workforce requirements, and infrastructure needs.
+          The panel also explored electricity and water demand, local planning, infrastructure investment, community engagement, and cooling technologies. Dr. Chen raised closed-loop cooling as an approach to managing water consumption.
         </p>
         <p className="mt-3">
-          Panelists emphasized that understanding these differences is critical for local governments and residents evaluating potential projects. Community leaders need to understand how data centers may affect transportation systems, electric grids, water resources, emergency services, and future growth plans before making long-term development decisions. Rather than advocating for or against data center development, speakers stressed the importance of helping communities access reliable information and carefully evaluate how proposed projects align with local priorities.
-        </p>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Balancing Economic Benefits and Community Concerns
-        </h3>
-        <p>
-          The panel explored both the opportunities and challenges associated with data center investments in rural areas. Potential benefits include capital investment, expansion of local tax bases, infrastructure improvements, and increased visibility within the digital economy. At the same time, rural communities are increasingly asking questions about electricity demand, water consumption, land-use changes, environmental impacts, and the long-term commitments developers are willing to make to host communities.
-        </p>
-        <p className="mt-3">
-          Dr. Chen emphasized that these decisions should be guided by transparent information, meaningful community engagement, and a clear understanding of local goals rather than by assumptions or speculation.
-        </p>
-
-        <blockquote
-          className="my-6 pl-4 py-1 text-sm leading-relaxed italic"
-          style={{ borderLeft: '3px solid #F56600', color: '#4a5568' }}
-        >
-          &ldquo;Communities need access to accurate, evidence-based information so they can evaluate both benefits and tradeoffs. The goal is not simply to attract development, but to ensure that development aligns with community priorities and long-term well-being.&rdquo;
-          <span className="block mt-2 not-italic font-medium" style={{ color: '#0c2340' }}>
-            &mdash; Dr. Chien-fei Chen
-          </span>
-        </blockquote>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Bringing Research to the Community Conversation
-        </h3>
-        <p>
-          Dr. Chen highlighted her research examining public acceptance of data centers and AI-related infrastructure. She discussed a multidimensional framework that helps explain how communities perceive and respond to emerging technologies.
-        </p>
-        <p className="mt-3">
-          A key element of her presentation focused on distinguishing between established scientific evidence, emerging findings that require additional study, and claims that have not yet been adequately validated. She emphasized that communities should rely on credible research when evaluating proposals and negotiating with developers. Panelists agreed that evidence-based decision-making can help local governments identify information gaps, ask more informed questions, and avoid unintended consequences while maximizing potential benefits.
-        </p>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Environmental and Public Health Considerations
-        </h3>
-        <p>
-          The discussion also addressed environmental and public health issues associated with data-center development. Drawing on emerging research, Dr. Chen outlined factors communities may wish to monitor, including energy use, water consumption, noise, heat generation, air quality, and other environmental exposures. While some impacts are increasingly understood, panelists noted that important questions remain regarding long-term cumulative effects and how impacts may differ across facility designs and technologies. Speakers emphasized that transparency, ongoing monitoring, and public engagement are essential components of responsible development.
-        </p>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Negotiating for Long-Term Community Benefits
-        </h3>
-        <p>
-          Another major topic focused on how rural communities can prepare for and negotiate potential data-center investments. Panelists discussed considerations such as infrastructure upgrades, environmental protections, water and energy resources, tax revenues, community-benefit agreements, emergency-service capacity, land-use planning, and long-term accountability measures. Speakers noted that successful projects are often built on clear expectations, transparent communication, and agreements that align economic development goals with community priorities.
-        </p>
-
-        <h3 className="text-base font-semibold mt-6 mb-3" style={{ color: '#0c2340' }}>
-          Looking Ahead
-        </h3>
-        <p>
-          Throughout the session, panelists returned to a common message: rural communities should play an active role in shaping their technological future. As demand for AI and cloud-computing infrastructure continues to grow, community leaders increasingly face complex decisions about how these projects fit into local visions for economic prosperity, environmental sustainability, and quality of life. Rather than simply reacting to proposals, speakers encouraged rural communities to become informed partners in evaluating how data centers and other AI-related infrastructure can contribute to their long-term development goals.
+          Her participation highlights the value of environmental sociology in understanding the relationships among technological development, infrastructure, environmental conditions, health, and community well-being. Through interdisciplinary research and stakeholder engagement, the GRIT Lab continues to support informed decision-making and community resilience.
         </p>
 
         <div
@@ -159,24 +117,28 @@ const newsData = [
         >
           <dl className="space-y-2.5">
             <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
-              <dt className="font-semibold" style={{ color: '#0c2340' }}>Session</dt>
-              <dd className="italic">The Road Ahead: Rural Data Warehouses</dd>
+              <dt className="font-semibold" style={{ color: '#0c2340' }}>Event</dt>
+              <dd>29th Annual South Carolina Rural Health Conference</dd>
             </div>
             <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
-              <dt className="font-semibold" style={{ color: '#0c2340' }}>Event</dt>
-              <dd>South Carolina Rural Health Conference (29th Annual)</dd>
+              <dt className="font-semibold" style={{ color: '#0c2340' }}>Session</dt>
+              <dd className="italic">The Road Ahead: Rural Data Warehouses and Emerging Challenges</dd>
             </div>
             <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
               <dt className="font-semibold" style={{ color: '#0c2340' }}>Date</dt>
-              <dd>October 22–23, 2026</dd>
+              <dd>Thursday, October 22, 2026, 11:00 a.m.–12:00 p.m.</dd>
             </div>
             <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
               <dt className="font-semibold" style={{ color: '#0c2340' }}>Location</dt>
               <dd>Spartanburg, South Carolina</dd>
             </div>
             <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
-              <dt className="font-semibold" style={{ color: '#0c2340' }}>Host</dt>
-              <dd>South Carolina Department of Rural Health</dd>
+              <dt className="font-semibold" style={{ color: '#0c2340' }}>Moderator</dt>
+              <dd>Paola Gutierrez, South Carolina Office of Rural Health</dd>
+            </div>
+            <div className="grid grid-cols-[6rem_1fr] sm:grid-cols-[7rem_1fr] gap-x-3 gap-y-1 items-baseline">
+              <dt className="font-semibold" style={{ color: '#0c2340' }}>Panelists</dt>
+              <dd>Dr. Chien-fei Chen (Clemson University); Benny Middleton (DC BLOX); Ken Harvin (South Carolina Association for Community Economic Development)</dd>
             </div>
           </dl>
         </div>

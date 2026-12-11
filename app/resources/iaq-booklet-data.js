@@ -5,14 +5,17 @@ export const iaqMaterials = {
   id: 'iaq-materials',
   title: 'Indoor Air Quality Materials',
   description:
-    'Educational materials from the Healthy Home, Healthy Breathing booklet, developed to help families understand indoor air quality and take simple, practical steps toward cleaner and healthier homes.',
+    'These educational materials were developed by the Healthy Home Intervention Project research team at Clemson University as part of a Wellcome-funded research initiative examining the relationships between housing conditions, indoor air quality, and human health. The materials aim to help individuals and families better understand indoor air pollution and explore practical, affordable ways to support healthier home environments.',
   subcategories: [
     {
       id: 'iaq-intro',
       label: 'Introduction',
       blocks: [
         {
-          p: `Your home is where your family sleeps, plays, and grows. The air in your home can affect how your family feels and breathes. You do not need a perfect home to make the air better. Small steps can help, such as turning on the kitchen fan, using a cleaner without fragrance, or reporting a leak.`,
+          p: `This booklet is designed to help individuals and families, particularly expectant parents and families with young children, better understand indoor air quality and its relationship to health. It covers four main topics: indoor air quality and common pollution sources, indoor air during pregnancy and early childhood, respiratory health and common asthma and allergy triggers, and moisture control and mold prevention.`,
+        },
+        {
+          p: `Each chapter provides science-based information, practical and affordable action steps, and trusted educational resources to help families make informed decisions and create healthier home environments.`,
         },
         { h: 'How to use this booklet' },
         {
