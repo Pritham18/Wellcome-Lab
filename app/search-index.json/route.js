@@ -77,7 +77,15 @@ export function GET() {
     add(p.url, p.title, 'Publication', [p.authors, p.source, p.doi].join(' '), p.abstract),
   )
   chapters.slice(1).forEach((c) => add(c.url, c.title, 'Indoor air guide', '', JSON.stringify(c.blocks)))
-  team.forEach((m) => add(personUrl(m), m.name, 'Team', m.roleLabel + ' ' + m.affiliation, m.bio))
+  team.forEach((m) =>
+    add(
+      personUrl(m),
+      m.name,
+      'Team',
+      [m.roleLabel, m.affiliation, m.education, ...(m.researchInterests || [])].filter(Boolean).join(' '),
+      m.bio,
+    ),
+  )
   tools.forEach((t, i) =>
     add(
       '/research/data#tool-' + i,

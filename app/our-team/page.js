@@ -11,7 +11,9 @@ export default function OurTeam() {
     affiliation: m.affiliation,
     photo: m.photo,
     roleLabel: m.roleLabel,
-    search: [m.name, m.affiliation, m.roleLabel, ...m.titles].join(' '),
+    search: [m.name, m.affiliation, m.roleLabel, ...m.titles, m.education, ...(m.researchInterests || [])]
+      .filter(Boolean)
+      .join(' '),
     groups: [categories.findIndex((g) => g.id === m.category)],
   }))
   return (

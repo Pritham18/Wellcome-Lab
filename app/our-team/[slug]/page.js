@@ -16,22 +16,32 @@ export default function Profile({ params }) {
   if (!m) notFound()
   const name = normalize(m.name.split(',')[0])
   const publications = papers.filter((p) => p.authors.split(', ').some((a) => normalize(a) === name))
+  const showInterests = Boolean(m.researchInterests?.length)
+  const backToTeam = (
+    <NextLink href="/our-team" label="Explore">
+      All team members
+    </NextLink>
+  )
   return (
     <>
       <div className="wrap profile">
         <Breadcrumb parents={[['/our-team', 'Our team']]} />
-        <div className="profile-info">
+        <div className={m.education ? 'profile-info profile-education' : 'profile-info'}>
           <Avatar name={m.name} photo={m.photo} />
           <div>
-            <div className="eyebrow">{m.roleLabel}</div>
+            <div className="eyebrow">
+              {m.education ? (
+                <span>{m.roleLabel} · {m.affiliation}</span>
+              ) : m.roleLabel}
+            </div>
             <h1>{m.name}</h1>
-            <p className="lead">{m.affiliation}</p>
+            <p className="lead">{m.education || m.affiliation}</p>
           </div>
         </div>
       </div>
-      <div className="wrap body-grid page">
+      <div className={'wrap body-grid page' + (showInterests ? ' research-profile' : '')}>
         <article className="reading">
-          <h2>Biography</h2>
+          <h2>{showInterests ? 'About' : 'Biography'}</h2>
           <Prose text={m.bio} />
           {m.expandedBio && (
             <Fold title="Research & leadership">
@@ -53,13 +63,20 @@ export default function Profile({ params }) {
               ))}
             </Fold>
           )}
-          <NextLink href="/our-team" label="Explore">
-            All team members
-          </NextLink>
+          {!showInterests && backToTeam}
         </article>
         <aside>
-          <h3>Affiliations &amp; roles</h3>
-          <List items={m.titles} />
+          {showInterests ? (
+            <>
+              <h2>Research Interests</h2>
+              <List items={m.researchInterests} />
+            </>
+          ) : (
+            <>
+              <h3>Affiliations &amp; roles</h3>
+              <List items={m.titles} />
+            </>
+          )}
           {m.highlights?.length > 0 && (
             <>
               <h3>Highlights</h3>
@@ -68,6 +85,7 @@ export default function Profile({ params }) {
           )}
           {m.externalLink && <External href={m.externalLink}>Institutional profile</External>}
         </aside>
+        {showInterests && backToTeam}
       </div>
     </>
   )

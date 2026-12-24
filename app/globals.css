@@ -4294,3 +4294,74 @@ dialog {
 .reading .fold-body figure .image-btn {
   margin-top: 10px;
 }
+
+/* Team profiles with a degree and research interests */
+.profile-education .eyebrow span {
+  text-wrap: balance;
+}
+.profile-education .lead {
+  font-weight: 600;
+  font-size: clamp(16px, 1.22vw, 19px);
+  text-wrap: balance;
+}
+.research-profile {
+  row-gap: 28px;
+  column-gap: clamp(46px, 6vw, 96px);
+  grid-template-columns: minmax(0, 1.85fr) minmax(284px, 1fr);
+}
+.research-profile .reading > p:last-child,
+.research-profile .next {
+  margin-block: 0;
+}
+.research-profile .reading > p {
+  text-wrap: pretty;
+}
+.research-profile aside h2 {
+  font-size: clamp(24px, 1.9vw, 30px);
+  line-height: 1.24;
+  margin-bottom: 12px;
+}
+.research-profile aside ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  font-size: 16px;
+  line-height: 1.48;
+  color: #2c5065;
+}
+.research-profile aside li {
+  margin: 0;
+  padding: 15px 0;
+  display: flex;
+  align-items: baseline;
+  gap: 13px;
+  text-wrap: pretty;
+}
+.research-profile aside li + li {
+  border-top: 1px solid var(--line);
+}
+.research-profile aside li::before {
+  content: '';
+  flex: none;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--teal);
+  transform: translateY(-0.15em);
+}
+@media (max-width: 650px) {
+  .profile-education .eyebrow {
+    gap: 9px;
+    font-size: 10.5px;
+    letter-spacing: 0.06em;
+  }
+  .profile-education .eyebrow::before {
+    width: 20px;
+  }
+  .profile-education .lead {
+    line-height: 1.5;
+  }
+  .research-profile aside li {
+    padding: 13px 0;
+  }
+}
