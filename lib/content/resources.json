@@ -1,0 +1,927 @@
+{
+  "categories": [
+    "Public health",
+    "Energy & housing",
+    "Climate resilience",
+    "Universities",
+    "Community groups"
+  ],
+  "records": [
+    {
+      "slug": "national-longitudinal-study-of-adolescent-to-adult-health-add-health",
+      "title": "National Longitudinal Study of Adolescent to Adult Health (Add Health)",
+      "url": "https://dupri.duke.edu/national-longitudinal-study-adolescent-adult-health",
+      "description": "The National Longitudinal Study of Adolescent to Adult Health (Add Health) is a nationally representative longitudinal study that follows U.S. adolescents from grades 7–12 in the 1994–95 school year into adulthood. The study includes multiple waves of data capturing physical and mental health, health behaviors, family background, education, and social contexts. Add Health is widely used to examine life-course health trajectories, social determinants of health, and population health disparities.",
+      "subhead": "National Datasets",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "National Datasets"
+      ]
+    },
+    {
+      "slug": "national-longitudinal-survey-of-youth-1979-nlsy79",
+      "title": "National Longitudinal Survey of Youth 1979 (NLSY79)",
+      "url": "https://dupri.duke.edu/national-longitudinal-survey-youth-1979",
+      "description": "The National Longitudinal Survey of Youth 1979 (NLSY79) follows a nationally representative cohort of individuals born between 1957 and 1964. Since 1979, the survey has collected detailed information on employment, income, education, family formation, and health. NLSY79 is a key resource for studying long-term socioeconomic conditions and their relationships with health and well-being across the life course.",
+      "subhead": "National Datasets",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "National Datasets"
+      ]
+    },
+    {
+      "slug": "panel-study-of-income-dynamics-psid",
+      "title": "Panel Study of Income Dynamics (PSID)",
+      "url": "https://dupri.duke.edu/panel-study-income-dynamics",
+      "description": "The Panel Study of Income Dynamics (PSID) is the longest-running nationally representative longitudinal household survey in the United States. Beginning in 1968, PSID tracks families and their descendants over time, collecting data on income, wealth, housing, employment, and health. The dataset supports research on economic inequality, health disparities, and intergenerational mobility.",
+      "subhead": "National Datasets",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "National Datasets"
+      ]
+    },
+    {
+      "slug": "national-health-and-nutrition-examination-survey-nhanes",
+      "title": "National Health and Nutrition Examination Survey (NHANES)",
+      "url": "https://dupri.duke.edu/national-health-and-nutrition-examination-survey",
+      "description": "The National Health and Nutrition Examination Survey (NHANES) is a nationally representative survey conducted by the Centers for Disease Control and Prevention that combines interviews, physical examinations, and laboratory tests. NHANES provides critical data on population health, nutrition, chronic disease prevalence, and environmental exposures, and is widely used in public health research and policy analysis.",
+      "subhead": "National Datasets",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "National Datasets"
+      ]
+    },
+    {
+      "slug": "south-carolina-department-of-public-health-sc-tracking",
+      "title": "South Carolina Department of Public Health - SC Tracking",
+      "url": "https://scdhec.gov/",
+      "description": "The South Carolina (SC) Tracking Program's mission is to provide a network of integrated health and environmental data to reduce the burden of environmental health conditions on South Carolinians and their families.",
+      "subhead": "State Datasets",
+      "categories": [
+        "Public health",
+        "Energy & housing"
+      ],
+      "more": [
+        {
+          "title": "South Carolina Department of Environmental Services – Bureau of Air Quality",
+          "description": "Protects and improves South Carolina's air quality through the development, implementation, and enforcement of state and federal air quality programs. BAQ oversees air permitting and regulatory compliance to reduce air pollution and protect public health, provides air quality construction and operating permits for industrial, commercial, and institutional facilities and supports these efforts with air quality modeling, technical assistance, and daily ozone forecasts."
+        }
+      ],
+      "keywords": [
+        "State Datasets",
+        "State Air Quality Resources"
+      ]
+    },
+    {
+      "slug": "tva-home-uplift-program-survey-for-residents-round-2-full-packet",
+      "title": "TVA Home Uplift Program Survey for Residents — Round 2 Full Packet",
+      "url": "/publications/tva-home-uplift-survey-round-2-packet.pdf",
+      "description": "Resident survey packet used to collect household-level information related to non-energy impacts of the Home Uplift Program.",
+      "subhead": "Project Resources",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "Project Resources"
+      ]
+    },
+    {
+      "slug": "how-weatherization-works",
+      "title": "How Weatherization Works",
+      "url": "https://www.energy.gov/scep/slsc/weatherization-assistance-program",
+      "description": "An overview of common weatherization measures used to improve home energy performance and living conditions. These measures include insulation upgrades, air sealing, heating and cooling system improvements, and basic health and safety checks. Weatherization helps reduce energy loss, lower utility costs, improve indoor comfort, and support healthier housing environments for households.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [
+        {
+          "title": "Weatherization and Health & Safety",
+          "description": "Information on how the U.S. Department of Energy’s Weatherization Assistance Program addresses health and safety concerns in homes. The program focuses on improving indoor air quality, managing moisture and mold risks, enhancing ventilation, and ensuring safe operation of heating systems, while protecting residents’ health during energy efficiency upgrades and home improvements."
+        }
+      ],
+      "keywords": [
+        "Weatherization Information"
+      ]
+    },
+    {
+      "slug": "weatherization-best-practices",
+      "group": "National Renewable Energy Laboratory (NREL)",
+      "title": "Weatherization Best Practices",
+      "url": "https://www.nrel.gov/buildings/weatherization.html",
+      "description": "Research-based guidance on effective weatherization strategies that improve building performance, reduce energy consumption, and enhance indoor comfort. These resources highlight proven techniques such as insulation upgrades, air sealing, and efficient heating and cooling systems, while providing technical recommendations to ensure energy savings, durability, and safe, high-quality home energy retrofit practices.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information",
+        "National Renewable Energy Laboratory (NREL)"
+      ]
+    },
+    {
+      "slug": "residential-energy-efficiency-resources",
+      "title": "Residential Energy Efficiency Resources",
+      "url": "https://www.nrel.gov/buildings/residential.html",
+      "description": "Technical and educational materials on improving home energy efficiency and implementing effective retrofit strategies. These resources provide guidance on insulation, heating and cooling systems, efficient appliances, and building upgrades that reduce energy consumption, lower household utility costs, improve indoor comfort, and support more sustainable residential energy use.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information"
+      ]
+    },
+    {
+      "slug": "healthy-indoor-environment-weatherization",
+      "group": "U.S. Environmental Protection Agency (EPA)",
+      "title": "Healthy Indoor Environment & Weatherization",
+      "url": "https://www.epa.gov/indoor-air-quality-iaq",
+      "description": "Resources on improving indoor air quality and reducing health risks through home energy improvements and better housing conditions. These materials provide guidance on ventilation, moisture control, pollutant reduction, and safe weatherization practices, helping households create healthier indoor environments while improving energy efficiency and protecting the health of residents.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [
+        {
+          "title": "Indoor Air Quality (IAQ)",
+          "description": "Comprehensive guidance from the U.S. Environmental Protection Agency on indoor air pollutants, ventilation, and strategies for maintaining healthy homes. These resources explain common sources of indoor contamination, such as combustion pollutants, chemicals, and biological agents, and provide practical recommendations to improve air quality and reduce health risks in residential environments."
+        },
+        {
+          "title": "IAQ Tools for Homes",
+          "description": "Practical, easy-to-use resources developed by the U.S. Environmental Protection Agency to help households and community educators understand and improve indoor air quality. These tools provide guidance on identifying common indoor pollutants, improving ventilation, controlling moisture and mold, and adopting everyday practices that support healthier home environments."
+        }
+      ],
+      "keywords": [
+        "Weatherization Information",
+        "U.S. Environmental Protection Agency (EPA)",
+        "Indoor Air Quality and Health"
+      ]
+    },
+    {
+      "slug": "indoor-air-quality-tools-for-homes",
+      "title": "Indoor Air Quality Tools for Homes",
+      "url": "https://www.epa.gov/iaq-schools",
+      "description": "Practical guidance for reducing indoor pollutants, improving ventilation, and maintaining healthy living environments in residential buildings. These tools provide easy-to-use recommendations for identifying common indoor air contaminants, managing moisture and mold, improving airflow, and adopting everyday practices that support healthier homes and better indoor environmental quality for families.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information"
+      ]
+    },
+    {
+      "slug": "energy-saver-doe-consumer-guide",
+      "group": "Additional Educational & Community Resources",
+      "title": "Energy Saver (DOE Consumer Guide)",
+      "url": "https://www.energy.gov/energysaver",
+      "description": "A consumer-friendly guide developed by the U.S. Department of Energy that provides practical, easy-to-understand tips on improving home energy efficiency. The guide covers insulation, air sealing, heating and cooling systems, appliances, and renewable energy options, helping households reduce energy costs, improve comfort, and make informed decisions about home energy upgrades.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information",
+        "Additional Educational & Community Resources"
+      ]
+    },
+    {
+      "slug": "low-income-energy-affordability-network-lean",
+      "title": "Low-Income Energy Affordability Network (LEAN)",
+      "url": "https://masslean.org/",
+      "description": "A collaborative network that shares best practices, research, and practical resources to support energy affordability and efficiency programs for low-income households. LEAN connects policymakers, utilities, community organizations, and researchers to improve program design, expand access to energy assistance, and promote equitable energy efficiency and weatherization initiatives nationwide.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information"
+      ]
+    },
+    {
+      "slug": "weatherization-plus-health-initiative-doe",
+      "group": "Reports & Evidence-Based Resources",
+      "title": "Weatherization Plus Health Initiative (DOE)",
+      "url": "https://www.energy.gov/eere/wap/weatherization-plus-health",
+      "description": "A U.S. Department of Energy initiative that integrates home energy efficiency improvements with targeted health interventions. The program promotes collaboration between weatherization providers, public health agencies, and community organizations to address housing-related health risks, improve indoor environments, and maximize both energy savings and health benefits for vulnerable households.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information",
+        "Reports & Evidence-Based Resources"
+      ]
+    },
+    {
+      "slug": "national-academies-reports-on-weatherization-and-health",
+      "title": "National Academies Reports on Weatherization and Health",
+      "url": "https://nap.nationalacademies.org",
+      "description": "Evidence-based reports and research summaries that examine the connections between home energy improvements, health outcomes, safety, and economic benefits. These resources synthesize findings from interdisciplinary studies on housing, energy efficiency, and public health, providing policy-relevant insights for researchers, practitioners, and decision-makers working on healthy and energy-efficient homes.",
+      "subhead": "Weatherization Information",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Weatherization Information"
+      ]
+    },
+    {
+      "slug": "south-carolina-office-of-economic-opportunity-weatherization-assistance-prog",
+      "title": "South Carolina Office of Economic Opportunity – Weatherization Assistance Program",
+      "url": "https://oepp.sc.gov/weatherization",
+      "description": "Provides resources and funds to help South Carolina residents adapt to healthy homes initiative.",
+      "subhead": "State Weatherization Resources",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "State Weatherization Resources"
+      ]
+    },
+    {
+      "slug": "energy-saver-home-electrification",
+      "title": "Energy Saver Home Electrification",
+      "url": "https://www.energy.gov/energysaver/heat-pump-systems",
+      "description": "Consumer-focused guidance from the U.S. Department of Energy on transitioning homes to electric technologies. The resource explains electric heating and cooling systems, induction cooking, water heating, and efficient appliances, while providing practical information on costs, benefits, and energy savings associated with residential electrification and cleaner home energy solutions.",
+      "subhead": "Electrification",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Electrification"
+      ]
+    },
+    {
+      "slug": "building-electrification-decarbonization-research",
+      "title": "Building Electrification & Decarbonization Research",
+      "source": "Lawrence Berkeley National Laboratory (LBNL)",
+      "url": "https://buildings.lbl.gov",
+      "description": "Research and technical resources on building electrification, including studies on heat pumps, induction cooking technologies, electrical panel capacity, and grid integration. LBNL also examines policy, market adoption, and equity considerations, providing evidence-based insights that support the transition to efficient, low-carbon residential energy systems.",
+      "subhead": "Electrification",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Electrification"
+      ]
+    },
+    {
+      "slug": "rewiring-america",
+      "group": "Policy Resources",
+      "title": "Rewiring America",
+      "url": "https://www.rewiringamerica.org",
+      "description": "A nonprofit organization providing practical guidance and policy resources to accelerate household electrification across the United States. The organization offers tools on electrification incentives, cost savings, and home upgrade planning, while also supporting workforce development and policy initiatives that expand access to clean energy technologies and affordable electric homes.",
+      "subhead": "Electrification",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Electrification",
+        "Policy Resources"
+      ]
+    },
+    {
+      "slug": "aceee-building-electrification",
+      "title": "ACEEE Building Electrification",
+      "url": "https://www.aceee.org/",
+      "description": "Research and policy analysis from the American Council for an Energy-Efficient Economy (ACEEE) examining the impacts of building electrification on energy affordability, greenhouse gas emissions, and public health. These resources provide data-driven insights, policy recommendations, and technical analysis to support equitable, efficient, and low-carbon transitions in residential and commercial buildings.",
+      "subhead": "Electrification",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Electrification"
+      ]
+    },
+    {
+      "slug": "american-council-for-an-energy-efficient-economy-state-and-local-policy-data",
+      "title": "American Council for an Energy-Efficient Economy State and Local Policy Database",
+      "url": "https://database.aceee.org/",
+      "description": "ACEEE's State and Local Policy Database includes comprehensive information on energy efficiency policies currently implemented at the state and local level. The database tracks policy activity across multiple sectors, including government, utilities, transportation, buildings, combined heat and power, and appliance standards. Click a state or city on the map to learn more about the policies that encourage energy efficiency in each area.",
+      "subhead": "State Electrification Resources",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "State Electrification Resources"
+      ]
+    },
+    {
+      "slug": "healthy-homes",
+      "group": "Centers for Disease Control and Prevention (CDC)",
+      "title": "Healthy Homes",
+      "url": "https://www.cdc.gov/healthyhomes/index.html",
+      "description": "Resources from the Centers for Disease Control and Prevention (CDC) that provide information on housing-related health risks and strategies for creating safer home environments. These materials address issues such as mold, combustion pollutants, ventilation, pests, and chemical exposures, while offering guidance to reduce environmental hazards and protect residents’ health.",
+      "subhead": "Indoor Air Quality and Health",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Indoor Air Quality and Health",
+        "Centers for Disease Control and Prevention (CDC)"
+      ]
+    },
+    {
+      "slug": "harvard-t-h-chan-indoor-air-quality-health",
+      "group": "Research & Public Health Resources",
+      "title": "Harvard T.H. Chan – Indoor Air Quality & Health",
+      "url": "https://www.hsph.harvard.edu/environmental-health/research/the-center-for-climate-health-and-the-global-environment/",
+      "description": "Research and educational resources from the Harvard T.H. Chan School of Public Health examining the relationships between indoor environments, air pollution exposure, and human health outcomes. These materials highlight scientific studies on ventilation, indoor pollutants, and building conditions, providing evidence to support healthier homes, workplaces, and public buildings.",
+      "subhead": "Indoor Air Quality and Health",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Indoor Air Quality and Health",
+        "Research & Public Health Resources"
+      ]
+    },
+    {
+      "slug": "who-housing-and-health-guidelines",
+      "title": "WHO Housing and Health Guidelines",
+      "url": "https://www.who.int/publications/i/item/9789241550376",
+      "description": "Evidence-based recommendations from the World Health Organization on how housing conditions influence health and well-being. The guidelines summarize global research on issues such as indoor air quality, temperature, crowding, noise, and building safety, providing policy guidance to support healthier housing environments and reduce health risks associated with poor living conditions.",
+      "subhead": "Indoor Air Quality and Health",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Indoor Air Quality and Health"
+      ]
+    },
+    {
+      "slug": "united-states-environmental-protection-agency-epa-region-4-southeast",
+      "title": "United States Environmental Protection Agency (EPA) Region 4 (Southeast)",
+      "url": "https://www.epa.gov/aboutepa/about-epa-region-4-southeast",
+      "description": "Provides resources, information and Service to the Southeast region including Alabama, Florida, Georgia, Kentucky, Mississippi, North Carolina, South Carolina, Tennessee and 7 Tribes.",
+      "subhead": "State Air Quality Resources",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "State Air Quality Resources"
+      ]
+    },
+    {
+      "slug": "community-microgrids",
+      "group": "U.S. Department of Energy (DOE)",
+      "title": "Community Microgrids",
+      "url": "https://www.energy.gov/oe/microgrids-0",
+      "description": "An overview of how community microgrids enhance energy resilience, reliability, and equity, particularly during extreme weather events and power outages. These resources explain how locally controlled energy systems—often integrating renewable energy and storage—can maintain critical services, support vulnerable communities, and strengthen grid reliability while advancing cleaner and more decentralized energy systems.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids",
+        "U.S. Department of Energy (DOE)"
+      ]
+    },
+    {
+      "slug": "office-of-electricity-microgrid-research",
+      "title": "Office of Electricity – Microgrid Research",
+      "url": "https://www.energy.gov/oe/microgrid-program",
+      "description": "Research programs from the U.S. Department of Energy’s Office of Electricity that support the planning, design, testing, and deployment of microgrid systems. These initiatives advance technologies, tools, and demonstration projects that improve grid reliability, integrate renewable energy, and strengthen energy resilience for communities, critical infrastructure, and essential services.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids"
+      ]
+    },
+    {
+      "slug": "microgrid-research-and-analysis",
+      "group": "National Renewable Energy Laboratory (NREL)",
+      "title": "Microgrid Research and Analysis",
+      "url": "https://www.nrel.gov/grid/microgrids.html",
+      "description": "Resources from the National Renewable Energy Laboratory (NREL) that provide tools, case studies, and technical guidance for designing, modeling, and evaluating microgrid systems. These materials support researchers, planners, and policymakers in understanding microgrid performance, integrating renewable energy and storage, and improving energy resilience for communities and critical facilities.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids",
+        "National Renewable Energy Laboratory (NREL)"
+      ]
+    },
+    {
+      "slug": "resilient-energy-systems-microgrids",
+      "title": "Resilient Energy Systems & Microgrids",
+      "url": "https://www.nrel.gov/grid/community-resilience.html",
+      "description": "Research from the National Renewable Energy Laboratory (NREL) on how resilient energy systems and microgrids can support critical facilities and vulnerable communities. These resources examine strategies for integrating distributed energy, storage, and advanced controls to maintain power during disruptions, enhance grid resilience, and improve energy security in the face of extreme weather and climate risks.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids"
+      ]
+    },
+    {
+      "slug": "clean-energy-group-resilient-power-project",
+      "group": "Community & Policy Resources",
+      "title": "Clean Energy Group – Resilient Power Project",
+      "url": "https://www.cleanegroup.org/ceg-project/resilient-power-project/",
+      "description": "A research and policy initiative that provides case studies, reports, and guidance on solar-plus-storage microgrids designed to support affordable housing, community facilities, and critical services. The project highlights how resilient clean energy systems can protect vulnerable communities during power outages while advancing energy equity and climate resilience.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids",
+        "Community & Policy Resources"
+      ]
+    },
+    {
+      "slug": "rocky-mountain-institute-rmi-community-energy-resilience",
+      "title": "Rocky Mountain Institute (RMI): Community Energy Resilience",
+      "url": "https://rmi.org/our-work/electricity/community-energy-resilience/",
+      "description": "Resources and strategies from the Rocky Mountain Institute focused on equitable and community-centered energy resilience planning. These materials explore how distributed energy systems, microgrids, and clean energy technologies can strengthen local energy systems, improve reliability during disruptions, and support resilient, low-carbon communities through inclusive planning and policy solutions.",
+      "subhead": "Microgrids",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Microgrids"
+      ]
+    },
+    {
+      "slug": "national-longitudinal-study-of-adolescent-to-adult-health",
+      "title": "National Longitudinal Study of Adolescent to Adult Health",
+      "url": "https://www.icpsr.umich.edu/web/ICPSR/studies/21600",
+      "description": "A nationally representative longitudinal study that follows U.S. adolescents who were in grades 7–12 during the 1994–1995 school year into adulthood. The dataset includes multiple waves of data covering physical and mental health, social environments, family background, and economic conditions, supporting research on life-course health, social determinants, and population health disparities.",
+      "subhead": "Survey data",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "Survey data"
+      ]
+    },
+    {
+      "slug": "cdc-research-data-center-rdc",
+      "title": "CDC Research Data Center (RDC)",
+      "url": "https://www.cdc.gov/rdc/",
+      "description": "The CDC Research Data Center, operated by the National Center for Health Statistics, provides researchers secure access to restricted-use health and survey data that are not available in public-use datasets. Through an approved application process, researchers can analyze detailed data while ensuring the confidentiality and privacy of individuals and institutions represented in the data.",
+      "subhead": "Survey data",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "Survey data"
+      ]
+    },
+    {
+      "slug": "psid-simba-zip-files",
+      "title": "PSID SIMBA ZIP Files",
+      "url": "https://simba.isr.umich.edu/Zips/ZipMain.aspx",
+      "description": "The SIMBA ZIP Files page, hosted by the Panel Study of Income Dynamics (PSID) at the University of Michigan, provides downloadable packages of PSID main and supplemental datasets, codebooks, and documentation. These files enable researchers to access detailed longitudinal data on families and individuals, supporting research on economic conditions, demographics, health, and social dynamics over time.",
+      "subhead": "Survey data",
+      "categories": [
+        "Public health"
+      ],
+      "more": [],
+      "keywords": [
+        "Survey data"
+      ]
+    },
+    {
+      "slug": "fema-building-community-resilience",
+      "group": "Federal & National Resources",
+      "title": "FEMA – Building Community Resilience",
+      "url": "https://www.fema.gov/emergency-managers/national-preparedness/frameworks/resilience",
+      "description": "Guidance from the Federal Emergency Management Agency (FEMA) on preparing for, responding to, and recovering from climate-related disasters and extreme weather events. These resources provide tools and strategies for risk assessment, hazard mitigation, infrastructure planning, and community preparedness to strengthen long-term resilience and reduce the impacts of natural hazards.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "Building Community Resilience (Federal Emergency Management Agency, FEMA)",
+          "description": "Guidance and tools developed by FEMA to help communities prepare for, respond to, and recover from climate-related disasters and extreme events. These resources support risk assessment, hazard mitigation planning, infrastructure protection, and community preparedness efforts that reduce disaster impacts and strengthen long-term resilience."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Federal & National Resources",
+        "Federal & National Climate Resilience Resources"
+      ]
+    },
+    {
+      "slug": "noaa-climate-resilience-toolkit",
+      "title": "NOAA Climate Resilience Toolkit",
+      "url": "https://toolkit.climate.gov",
+      "description": "A collection of tools, data resources, and case studies developed by the National Oceanic and Atmospheric Administration to support climate-informed decision-making. The toolkit helps communities, planners, and policymakers assess climate risks, understand local impacts, and develop strategies for climate adaptation, hazard mitigation, and long-term resilience planning.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "Climate Resilience Toolkit (National Oceanic and Atmospheric Administration, NOAA)",
+          "description": "A collection of tools, datasets, and case studies designed to support climate-informed decision-making for communities, planners, and policymakers. The toolkit provides guidance on assessing climate risks, understanding local impacts, and developing adaptation strategies that strengthen resilience to climate variability, extreme weather events, and long-term environmental change."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Federal & National Climate Resilience Resources"
+      ]
+    },
+    {
+      "slug": "urban-sustainability-directors-network-usdn",
+      "group": "Planning & Community-Based Resources",
+      "title": "Urban Sustainability Directors Network (USDN)",
+      "url": "https://www.usdn.org",
+      "description": "A peer network and resource hub that supports local government leaders advancing sustainability and climate resilience initiatives. USDN provides tools, research, and collaborative learning opportunities focused on resilience planning, equity-centered climate strategies, and community-based solutions that help cities address climate risks and build more sustainable and inclusive communities.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "Urban Sustainability Directors Network (USDN)",
+          "description": "A peer network and resource hub for local government leaders working to advance sustainability and climate resilience initiatives. USDN provides tools, research, and collaborative learning opportunities that support equity-focused planning, community engagement, and innovative strategies to help cities address climate risks and build more resilient and inclusive communities."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Planning & Community-Based Resources",
+        "Planning & Community-Based Resilience Networks"
+      ]
+    },
+    {
+      "slug": "american-planning-association-resilience-hazard-mitigation",
+      "title": "American Planning Association – Resilience & Hazard Mitigation",
+      "url": "https://www.planning.org/planning/2020/fall/climate-resilience/",
+      "description": "Resources from the American Planning Association that provide planning frameworks and best practices for integrating climate resilience and hazard mitigation into community planning. These materials highlight strategies that connect climate risks, public health, land use, and infrastructure planning to help communities prepare for and adapt to environmental hazards.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "Resilience & Hazard Mitigation (American Planning Association)",
+          "description": "Planning frameworks and best practices that integrate climate risks, public health considerations, and infrastructure resilience into local and regional planning processes. These resources support planners and policymakers in developing strategies that reduce hazard impacts, strengthen community preparedness, and promote sustainable, resilient development in the face of climate and environmental challenges."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Planning & Community-Based Resilience Networks"
+      ]
+    },
+    {
+      "slug": "hhs-climate-health-program",
+      "group": "Health & Energy Resilience",
+      "title": "HHS Climate & Health Program",
+      "url": "https://www.hhs.gov/climate-change-health-equity-environmental-justice",
+      "description": "Resources from the U.S. Department of Health and Human Services that examine the connections between climate change, health risks, and community resilience. These materials provide research, policy guidance, and tools that help public health agencies and communities understand climate-related health impacts and develop strategies to protect vulnerable populations.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "Climate & Health Program (U.S. Department of Health and Human Services, HHS)",
+          "description": "Resources that examine the links between climate change, environmental exposures, and public health risks. The program provides research, guidance, and tools to help public health agencies, communities, and policymakers understand climate-related health impacts and develop integrated strategies that support health-informed resilience planning and protect vulnerable populations."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Health & Energy Resilience",
+        "Health, Energy, and Climate Resilience"
+      ]
+    },
+    {
+      "slug": "south-carolina-sea-grant-consortium-resilience-planning-archives",
+      "group": "Resiliency Planning",
+      "title": "South Carolina Sea Grant Consortium – Resilience Planning Archives",
+      "url": "https://www.scseagrant.org/resilience-planning/",
+      "description": "A collection of resources and planning documents focused on climate resilience and hazard mitigation in South Carolina. The archive includes reports, proposals, and planning tools that support coastal and community resilience efforts, helping local governments, researchers, and organizations address climate risks and strengthen long-term environmental and infrastructure resilience.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "SC Sea Grant – Resilience Planning",
+          "description": "This resource outlines resilience planning efforts in South Carolina, offering tools, guidance, and community-based approaches. It helps local stakeholders develop strategies to address climate change, coastal hazards, and environmental challenges."
+        },
+        {
+          "title": "South Carolina Resilience Planning Archives (South Carolina Sea Grant Consortium)",
+          "description": "A collection of resilience planning documents, proposals, and technical resources related to climate adaptation and hazard mitigation in South Carolina. These materials support researchers, planners, and community leaders in understanding regional climate risks, developing adaptation strategies, and advancing coordinated resilience efforts across coastal and inland communities."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "Resiliency Planning",
+        "State & Regional Resilience Planning (South Carolina)"
+      ]
+    },
+    {
+      "slug": "south-carolina-office-of-resilience",
+      "title": "South Carolina Office of Resilience",
+      "url": "https://scor.sc.gov/",
+      "description": "Resources and official documents related to resilience planning, hazard mitigation, and climate adaptation policies in South Carolina. The Office of Resilience provides guidance, reports, and program information that support state and local efforts to reduce disaster risks, strengthen infrastructure, and enhance community resilience to flooding, extreme weather, and climate impacts.",
+      "subhead": "Resilience Actions or Plans",
+      "categories": [
+        "Energy & housing",
+        "Climate resilience"
+      ],
+      "more": [
+        {
+          "title": "South Carolina Office of Resilience",
+          "description": "State-level resources on resilience planning, hazard mitigation strategies, and climate-related policies in South Carolina. The office provides reports, planning guidance, and program information that support state and local efforts to reduce disaster risks, strengthen infrastructure, address flooding and extreme weather impacts, and promote long-term community resilience."
+        }
+      ],
+      "keywords": [
+        "Resilience Actions or Plans",
+        "State & Regional Resilience Planning (South Carolina)"
+      ]
+    },
+    {
+      "slug": "tva-home-uplift-metro-areas-final-report-on-non-energy-impacts",
+      "title": "TVA Home Uplift Metro Areas Final Report on Non-Energy Impacts",
+      "url": "/publications/tva-home-uplift-nei-final-report-2022.pdf",
+      "description": "Final report evaluating non-energy impacts of TVA’s Home Uplift weatherization pilot, including energy affordability, household security, dwelling quality, and health and well-being outcomes.",
+      "subhead": "Project Resources",
+      "categories": [
+        "Energy & housing"
+      ],
+      "more": [],
+      "keywords": [
+        "Project Resources"
+      ]
+    },
+    {
+      "slug": "noaa-southeast-region-climate-resilience-toolkit",
+      "title": "NOAA Southeast Region Climate Resilience Toolkit",
+      "url": "https://www.noaa.gov/regions/southeast-region-on-climate-resilience-toolkit",
+      "description": "This NOAA toolkit provides region-specific climate data, tools, and case studies to support resilience planning in the Southeast U.S. It helps communities assess risks, understand climate impacts, and implement science-based adaptation strategies.",
+      "subhead": "Federal & National Climate Resilience Resources",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "Federal & National Climate Resilience Resources"
+      ]
+    },
+    {
+      "slug": "u-s-climate-resilience-toolkit-southeast",
+      "title": "U.S. Climate Resilience Toolkit (Southeast)",
+      "url": "https://toolkit.climate.gov/building-resilience-southeast",
+      "description": "This platform offers practical tools, datasets, and case studies to help communities prepare for climate risks. It focuses on regional partnerships, drought monitoring, and adaptation strategies that improve long-term resilience in the Southeast.",
+      "subhead": "Federal & National Climate Resilience Resources",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "Federal & National Climate Resilience Resources"
+      ]
+    },
+    {
+      "slug": "coastal-resilience-southeast-u-s-project",
+      "title": "Coastal Resilience Southeast U.S. Project",
+      "url": "https://coastalresilience.org/project/southeastus/",
+      "description": "This project provides interactive mapping tools and data to support coastal planning and conservation. It helps decision-makers evaluate risks such as flooding and sea-level rise, enabling more resilient land-use and infrastructure planning.",
+      "subhead": "Planning & Community-Based Resilience Networks",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "Planning & Community-Based Resilience Networks"
+      ]
+    },
+    {
+      "slug": "secoora-disaster-resilience-report",
+      "title": "SECOORA Disaster Resilience Report",
+      "url": "https://secoora.org/wp-content/uploads/2018/07/9a-DRC_TAMPA_Burger_public.pdf",
+      "description": "This report highlights regional collaboration efforts to improve disaster recovery and resilience. It emphasizes partnerships, planning frameworks, and strategies to strengthen preparedness and long-term recovery in Southeast coastal communities.",
+      "subhead": "Planning & Community-Based Resilience Networks",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "Planning & Community-Based Resilience Networks"
+      ]
+    },
+    {
+      "slug": "south-carolina-disaster-recovery-portal-scdrp",
+      "title": "South Carolina Disaster Recovery Portal (SCDRP)",
+      "url": "https://www.scdrp.secoora.org/",
+      "description": "This portal provides tools, datasets, and applications to support disaster recovery and resilience planning. It includes flood mapping, climate projections, and decision-support tools for communities, planners, and policymakers.",
+      "subhead": "Planning & Community-Based Resilience Networks",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "Planning & Community-Based Resilience Networks"
+      ]
+    },
+    {
+      "slug": "sc-sea-grant-tackles-resilience",
+      "title": "SC Sea Grant – Tackles Resilience",
+      "url": "https://www.scseagrant.org/sc-sea-grant-consortium-tackles-resilience/",
+      "description": "This initiative showcases how the South Carolina Sea Grant Consortium supports resilience through research, education, and partnerships. It focuses on coastal challenges, climate risks, and collaborative solutions to strengthen community adaptation.",
+      "subhead": "State & Regional Resilience Planning (South Carolina)",
+      "categories": [
+        "Climate resilience"
+      ],
+      "more": [],
+      "keywords": [
+        "State & Regional Resilience Planning (South Carolina)"
+      ]
+    },
+    {
+      "slug": "duke-nicholas-institute-education-research-network",
+      "title": "Duke Nicholas Institute (Education / Research Network)",
+      "url": "https://nicholasinstitute.duke.edu/education",
+      "description": "The Nicholas Institute at Duke University conducts interdisciplinary research and policy analysis on environmental challenges. It supports resilience initiatives through data, education, and collaboration across academic, governmental, and community partners.",
+      "subhead": "All Networks",
+      "categories": [
+        "Universities"
+      ],
+      "more": [],
+      "keywords": [
+        "All Networks"
+      ]
+    },
+    {
+      "slug": "university-of-california-berkeley-risk-resilience-lab",
+      "title": "University of California - Berkeley Risk-Resilience Lab",
+      "url": "https://risk.berkeley.edu/",
+      "description": "Develops and promotes data driven insights for a healthier safer communities, improve justice, safety and well-being for people and communities at risk, through policy-relevant research.",
+      "subhead": "All Networks",
+      "categories": [
+        "Universities"
+      ],
+      "more": [],
+      "keywords": [
+        "All Networks"
+      ]
+    },
+    {
+      "slug": "natural-hazards-center-university-of-colorado-boulder",
+      "title": "Natural Hazards Center (University of Colorado Boulder)",
+      "url": "https://hazards.colorado.edu/",
+      "description": "A leading research and information hub dedicated to advancing knowledge on natural hazards, disasters, and risk reduction. The Natural Hazards Center connects researchers, practitioners, and policymakers to improve disaster preparedness, mitigation, response, and recovery through interdisciplinary research, data sharing, training programs, and collaboration that supports more resilient communities.",
+      "subhead": "All Networks",
+      "categories": [
+        "Universities"
+      ],
+      "more": [],
+      "keywords": [
+        "All Networks"
+      ]
+    },
+    {
+      "slug": "building-healthy-communities-at-clemson",
+      "title": "Building Healthy Communities at Clemson",
+      "url": "https://www.clemson.edu/cbshs/",
+      "description": "Building Healthy Communities is a college-wide initiative to improve community health and well-being in South Carolina, works to improve lives through youth development and education access, social inclusion and community well-being, food security and the built environment, rural economic development, and access to health services.",
+      "subhead": "All Networks",
+      "categories": [
+        "Universities"
+      ],
+      "more": [],
+      "keywords": [
+        "All Networks"
+      ]
+    },
+    {
+      "slug": "trident-united-way",
+      "title": "Trident United Way",
+      "url": "https://www.tuw.org",
+      "description": "Trident United Way works to improve education, financial stability, and health in South Carolina communities. It partners with local organizations to provide resources, strengthen resilience, and support vulnerable populations through targeted programs.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    },
+    {
+      "slug": "trident-united-way-211-helpline",
+      "title": "Trident United Way – 211 Helpline",
+      "url": "https://www.tuw.org/211-helpline",
+      "description": "The 211 Helpline connects individuals to essential services such as housing, food, healthcare, and crisis support. It serves as a critical resource for navigating community assistance and improving resilience during emergencies and daily challenges.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    },
+    {
+      "slug": "united-for-alice",
+      "title": "United for ALICE",
+      "url": "https://www.unitedforalice.org/",
+      "description": "United for ALICE provides data and research on households that are working but struggling financially. It helps organizations and policymakers understand economic hardship and develop strategies to improve financial and community resilience.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    },
+    {
+      "slug": "gullah-geechee-chamber-of-commerce",
+      "title": "Gullah Geechee Chamber of Commerce",
+      "url": "https://www.gullahgeecheechamber.org/",
+      "description": "This organization supports economic development and cultural preservation within the Gullah Geechee community. It promotes entrepreneurship, heritage tourism, and business growth while strengthening resilience in historically underserved coastal populations.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    },
+    {
+      "slug": "coastal-conservation-association-cca-south-carolina",
+      "title": "Coastal Conservation Association (CCA) – South Carolina",
+      "url": "https://ccasouthcarolina.com",
+      "description": "A nonprofit organization dedicated to conserving marine resources and protecting coastal ecosystems. CCA South Carolina works with communities, policymakers, and scientists to promote sustainable fisheries management, habitat restoration, and coastal stewardship while supporting public education and community engagement efforts that strengthen environmental conservation along South Carolina’s coastal regions.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    },
+    {
+      "slug": "south-carolina-environmental-law-project-scelp",
+      "title": "South Carolina Environmental Law Project (SCELP)",
+      "url": "https://www.scelp.org",
+      "description": "A nonprofit public interest law organization dedicated to protecting South Carolina’s natural resources and environmental quality. SCELP provides legal advocacy, policy analysis, and community support to address issues such as coastal protection, water quality, land conservation, and sustainable development while promoting environmental justice and responsible stewardship of the state’s ecosystems.",
+      "subhead": "All Organizations",
+      "categories": [
+        "Community groups"
+      ],
+      "more": [],
+      "keywords": [
+        "All Organizations"
+      ]
+    }
+  ]
+}

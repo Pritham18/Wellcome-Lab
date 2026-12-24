@@ -1,0 +1,110 @@
+{
+  "platforms": [
+    {
+      "title": "GRIT Data Hub",
+      "description": "Compare housing, energy, public health and socioeconomic data alongside weather and environmental conditions.",
+      "links": [
+        {
+          "label": "Open GRIT",
+          "url": "https://grit.hitslab.app"
+        }
+      ]
+    },
+    {
+      "title": "ACCORD",
+      "description": "Search and compare state resilience plans with a platform that combines human review and AI-assisted policy analysis.",
+      "links": [
+        {
+          "label": "Open ACCORD",
+          "url": "https://sparc.hitslab.app"
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "title": "Environmental Justice Index (EJI)",
+      "description": "CDC and ATSDR rank census tracts using measures of environmental exposure, social conditions and health. Compare local patterns and review which indicators contribute to each ranking.",
+      "coverage": "U.S. census tracts",
+      "period": "2022 and 2024 editions",
+      "links": [
+        {
+          "label": "Explore the index",
+          "url": "https://www.atsdr.cdc.gov/place-health/php/eji/eji-explorer.html"
+        },
+        {
+          "label": "Methods and data",
+          "url": "https://eji.cdc.gov/"
+        }
+      ]
+    },
+    {
+      "title": "Low-Income Energy Affordability Data (LEAD)",
+      "description": "The U.S. Department of Energy combines American Community Survey estimates and utility data to compare energy costs as a share of household income. Filter by income, housing type or location.",
+      "coverage": "U.S. census tracts, cities, counties, tribal areas and states",
+      "period": "2018–2022 household survey estimates",
+      "links": [
+        {
+          "label": "Open the LEAD tool",
+          "url": "https://www.energy.gov/cmei/scep/low-income-energy-affordability-data-lead-tool"
+        }
+      ]
+    },
+    {
+      "title": "South Carolina resilience plan",
+      "description": "The South Carolina Office of Resilience tracks progress on the state’s resilience plan. Review implementation reports and the status of individual recommendations.",
+      "coverage": "South Carolina",
+      "period": "Updates by reporting period",
+      "links": [
+        {
+          "label": "View progress reports",
+          "url": "https://scor.sc.gov/index.php/SSRRRP/Progress"
+        }
+      ]
+    },
+    {
+      "title": "HHS emPOWER Map",
+      "description": "Explore counts of Medicare beneficiaries with claims for equipment that requires electricity. The map combines de-identified claims data with hazard information for emergency planning.",
+      "coverage": "U.S. states, territories, counties and ZIP codes",
+      "period": "Monthly updates",
+      "links": [
+        {
+          "label": "Open the map",
+          "url": "https://empowerprogram.hhs.gov/empowermap"
+        },
+        {
+          "label": "Data and methods",
+          "url": "https://empowerprogram.hhs.gov/about-empowermap.html"
+        }
+      ]
+    },
+    {
+      "title": "Heat and health indicators",
+      "description": "CDC’s Tracking Network brings together modeled temperatures, heat projections and records of emergency visits and hospitalizations for heat stress. Check the coverage for each measure before comparing areas.",
+      "coverage": "U.S. states and counties",
+      "period": "Years vary by indicator",
+      "links": [
+        {
+          "label": "Explore the data",
+          "url": "https://ephtracking.cdc.gov/DataExplorer/"
+        },
+        {
+          "label": "Indicator definitions",
+          "url": "https://www.cdc.gov/environmental-health-tracking/php/data-research/heat-heat-related-illness.html"
+        }
+      ]
+    },
+    {
+      "title": "Area Health Resources Files (AHRF)",
+      "description": "The Health Resources and Services Administration combines workforce, facility, population and economic data from more than 50 sources. Use geographic codes to link the files to other county-level data.",
+      "coverage": "U.S. counties, states and national totals",
+      "period": "Years vary by measure",
+      "links": [
+        {
+          "label": "Access the files",
+          "url": "https://data.hrsa.gov/topics/health-workforce/nchwa/ahrf#aboutAnchor"
+        }
+      ]
+    }
+  ]
+}

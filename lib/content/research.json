@@ -1,0 +1,127 @@
+{
+  "topics": {
+    "health-co-benefits-electrification": {
+      "label": "Electrification & weatherization",
+      "question": "How do home upgrades affect indoor air, energy bills and health?",
+      "paperIds": [
+        1,
+        9,
+        10
+      ]
+    },
+    "community-microgrids-energy-justice": {
+      "label": "Community microgrids",
+      "question": "Which essential services should local power networks protect during an outage?",
+      "paperIds": [
+        5,
+        4
+      ]
+    },
+    "built-environment-health": {
+      "label": "Built environment & health",
+      "question": "How do ventilation, temperature and building design affect health and comfort?",
+      "paperIds": [
+        9,
+        2
+      ]
+    },
+    "climate-energy-health": {
+      "label": "Climate, energy & health data",
+      "question": "Where do extreme weather, high energy costs and health risks overlap?",
+      "paperIds": [
+        6,
+        3
+      ]
+    },
+    "health-intervention": {
+      "label": "Home health interventions",
+      "question": "What can home visits and air monitoring tell us about exposure indoors?",
+      "paperIds": [
+        10,
+        1
+      ]
+    },
+    "policy-citizen-science": {
+      "label": "Policy & citizen science",
+      "question": "How can residents shape energy and health policy in their communities?",
+      "paperIds": [
+        8,
+        7
+      ]
+    }
+  },
+  "objectives": [
+    {
+      "title": "Understand overlapping risks",
+      "description": "Examine how extreme weather exposure, household energy burdens, power outages, and built environment challenges combine to affect health outcomes in low- and moderate-income communities. The study operationalizes socioeconomic, behavioral, and environmental dimensions of vulnerability."
+    },
+    {
+      "title": "Design solutions with residents",
+      "description": "Work with communities to design clean-energy strategies and evaluate the health co-benefits of integrated weatherization, electrification, and community microgrid adoption."
+    },
+    {
+      "title": "Put local plans into practice",
+      "description": "Develop participatory implementation pathways that center local priorities while scaling successful models from local demonstration projects to regional and national applications."
+    },
+    {
+      "title": "Make participation fair",
+      "description": "Ensure meaningful participation across diverse communities by integrating equity, representation, and accountability into research design and community engagement."
+    }
+  ],
+  "areas": [
+    {
+      "id": "tennessee",
+      "name": "State of Tennessee",
+      "summary": "Following the Center for Neighborhood Technology (CNT) housing cost-burden threshold, we define low- and moderate-income (LMI) households as those with incomes at or below 80% of area median income (AMI).",
+      "mapImage": "https://customer-assets.emergentagent.com/job_empower-research-1/artifacts/zrci20lm_image.png",
+      "overviewParagraphs": [
+        "Following the Center for Neighborhood Technology (CNT) housing cost-burden threshold, we define low- and moderate-income (LMI) households as those with incomes at or below 80% of area median income (AMI). AMI is the midpoint of a region's income distribution.",
+        "Tennessee is a key study region for understanding how energy burden intersects with housing quality, public health, and climate vulnerability across diverse urban and rural settings. County-level data reveal substantial variation in household energy burden, with many communities—particularly rural areas and older housing markets—spending a disproportionately high share of income on electricity and heating."
+      ],
+      "focalCommunity": {
+        "title": "Knoxville, Tennessee (TN)",
+        "paragraphs": [
+          "Knoxville is one of the primary study sites for several reasons. First, 10.9% of the population lives in poverty. Second, households at or below 200% of the Federal Poverty Level experience elevated energy burdens (approximately 9% of income). Third, transportation costs are high: annual vehicle operating costs can reach 29.03% of household income, and Knoxville has experienced a cumulative increase in average commute times since 2014. Fourth, many households face substantial tradeoffs between transportation and housing expenses (65.52%). Fifth, Knoxville has a large veteran population (29,035 residents between 2016 and 2020). Housing insecurity further compounds these pressures. Knoxville has a high share of renters (54.1%), and renters spend roughly 55% of income on housing and transportation combined, in addition to utility costs.",
+          "Knoxville also faces notable outdoor air quality challenges. Located in Knox County within the eastern Tennessee Valley, bounded by the Appalachian Mountains to the southeast and the Cumberland Mountains to the northwest, the region's topography can shape weather patterns and contribute to pollutant accumulation. The American Lung Association ranked Knoxville 22nd nationally for year-round particle pollution in 2018, and Knox County received a \"C\" grade for ozone pollution. The same report indicates that more than 10% of Knox County residents have asthma (pediatric and adult), and roughly 25% have another underlying condition that increases vulnerability to air pollution exposure. Air quality concerns are especially salient in neighborhoods such as Pond Gap, Western Heights, Vestal, and Parkridge & Five Points."
+        ]
+      },
+      "challenges": [
+        "High energy burden in rural and low-income counties",
+        "Inefficient building envelopes and aging housing stock",
+        "Reliance on outdated HVAC systems",
+        "Limited access to energy efficiency programs",
+        "Increasing exposure to extreme heat and storms",
+        "Elevated health risks for vulnerable populations"
+      ],
+      "broaderImpact": "Findings from Tennessee support the development of scalable, evidence-based strategies that advance equitable clean energy transitions and measurable health benefits across the Southeast."
+    },
+    {
+      "id": "south-carolina",
+      "name": "State of South Carolina",
+      "summary": "South Carolina faces substantial combined coastal and inland climate risks, with sea level rise, tidal flooding, and extreme precipitation posing long-term pressures on coastal counties.",
+      "mapImage": "https://customer-assets.emergentagent.com/job_empower-research-1/artifacts/s2m1o1px_image.png",
+      "overviewParagraphs": [
+        "South Carolina (SC) faces substantial combined coastal and inland climate risks, with sea level rise, tidal flooding, and extreme precipitation posing long-term pressures on coastal counties. State-level climate trend and resilience assessments indicate that these hazards are intensifying and are closely intertwined with social vulnerability, as low-income households are more likely to reside in lower-quality housing and infrastructure-constrained areas while simultaneously facing higher energy burdens and disaster-related impacts.",
+        "Statewide disaster assessments further document repeated exposure to extreme weather events, infrastructure disruption, and prolonged power outages across South Carolina, particularly affecting socially and economically vulnerable populations. These intersecting risks underpin why the Strategic Statewide Resilience and Risk Reduction Plan prioritizes flooding, housing, energy affordability, and equity as core focus areas for statewide adaptation and resilience efforts."
+      ],
+      "focalCommunity": {
+        "title": "Charleston, South Carolina (SC)",
+        "paragraphs": [
+          "Charleston County contains 212,589 housing units and 181,680 households, with renter households accounting for a substantial share. Between 2010 and 2020, the county's population increased by approximately 16%, while the greater Charleston metropolitan area has grown by about 46% since 2000, representing a net increase of roughly 250,000 residents. Rapid population growth combined with rising housing demand has intensified housing affordability pressures, with particularly pronounced impacts on low-income and renter households.",
+          "Energy costs pose a persistent challenge for low-income households. The U.S. Department of Energy's Weatherization and Intergovernmental Programs (WIP) reports that the average energy burden for all households in South Carolina is approximately 4.33%, while the burden for low-income households rises to about 8.36%; in Charleston County, low-income households experience an energy burden of approximately 8.5%, substantially higher than the national average. State-level assessments by the American Council for an Energy-Efficient Economy (ACEEE) further note that energy burdens for low-income households in South Carolina are among the highest in the United States, with some estimates reaching approximately 13%.",
+          "Charleston is among the coastal cities in the southeastern United States most vulnerable to flooding and sea level rise. Peer-reviewed research indicates that relative sea level at the Charleston tide gauge has risen by approximately 1.07 feet (about 0.3 meters) over the past 100 years, with a markedly accelerated rate in recent decades. Between 2012 and 2021, Charleston experienced an average of approximately 50 high-tide flooding events per year reaching 7 feet (MLLW), more than twice the frequency observed between 2002 and 2011.",
+          "Environmental justice research indicates that low-income and minority communities are more likely to be located in low-lying areas with inadequate drainage, proximity to major transportation corridors, or nearby pollution sources. Taylor et al. (2022) show that communities adjacent to the proposed flood protection seawall have long experienced compounded exposure to flooding, transportation-related fragmentation, and cumulative pollution. A systematic analysis indicates that under simulated storm surge scenarios, approximately 96% of highly vulnerable residential units are located within communities characterized by high social vulnerability, and about 99% of public housing units are exposed to significant flood risk."
+        ]
+      },
+      "challenges": [
+        "Persistently high energy costs relative to income",
+        "Inefficient and aging housing stock",
+        "Sea level rise and tidal flooding",
+        "Exposure to hurricanes and power outages",
+        "Environmental justice disparities",
+        "Compounded health risks from climate hazards"
+      ],
+      "broaderImpact": "South Carolina functions as a living laboratory for scalable, equitable energy-health solutions, informing regional strategies applicable across the southeastern United States."
+    }
+  ]
+}

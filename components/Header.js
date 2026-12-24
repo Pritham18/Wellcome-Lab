@@ -1,494 +1,382 @@
 'use client'
 
-import { useState } from 'react'
-import Link from 'next/link'
-import Image from 'next/image'
+import { useEffect, useMemo, useRef, useState } from 'react'
 import { usePathname } from 'next/navigation'
-import { Menu, X, Search, ChevronDown } from 'lucide-react'
-import { Button } from '@/components/ui/button'
 import {
-  DropdownMenu,
-  DropdownMenuContent,
-  DropdownMenuItem,
-  DropdownMenuTrigger,
-} from '@/components/ui/dropdown-menu'
-import { Input } from '@/components/ui/input'
-import {
-  Popover,
-  PopoverContent,
-  PopoverTrigger,
-} from '@/components/ui/popover'
+  Menu,
+  X,
+  Search,
+  ChevronDown,
+  ChevronRight,
+  ArrowRight,
+  ArrowUpRight,
+  FileText,
+  Layers,
+  BookOpen,
+  UsersRound,
+  MapPin,
+  Newspaper,
+  Library,
+  Database,
+} from 'lucide-react'
+import { Internal } from './Site'
+import { rank, normalize } from '@/lib/match'
+
+const links = [
+  ['Home', '/'],
+  [
+    'Research',
+    '/research',
+    [
+      ['Research areas', '/research/thrusts'],
+      ['Project objectives', '/research/objectives'],
+      ['Study areas', '/research/study-areas'],
+      ['About the project', '/about'],
+    ],
+  ],
+  ['Publications', '/research/publications'],
+  ['Data & Tools', '/research/data'],
+  [
+    'Resources',
+    '/resources',
+    [
+      ['Resource library', '/resources'],
+      ['Indoor air guide', '/resources/indoor-air-guide'],
+    ],
+  ],
+  ['Our Team', '/our-team'],
+  ['News', '/resources/news'],
+]
+const icons = {
+  Page: Layers,
+  Publication: FileText,
+  'Research area': Layers,
+  News: Newspaper,
+  'Indoor air guide': BookOpen,
+  'Study area': MapPin,
+  Team: UsersRound,
+  Resource: Library,
+  'Data & tools': Database,
+}
+function activeLink(pathname) {
+  const paths = links.filter(([, url]) => pathname === url || pathname.startsWith(url + '/'))
+  return paths.at(-1)?.[1] || (pathname.startsWith('/about') ? '/research' : '')
+}
+function closeOnBackdrop(e) {
+  if (e.target !== e.currentTarget) return
+  const { top, left, right, bottom } = e.currentTarget.getBoundingClientRect()
+  if (e.clientX < left || e.clientX > right || e.clientY < top || e.clientY > bottom)
+    e.currentTarget.close()
+}
+function ContentLinks({ items, close }) {
+  return items.map(([label, path]) => (
+    <Internal key={path} href={path} onClick={close}>
+      {label}
+      <ChevronRight size={16} />
+    </Internal>
+  ))
+}
+
+function SiteSearch({ dialog, close }) {
+  const [query, setQuery] = useState('')
+  const [index, setIndex] = useState([])
+  const [status, setStatus] = useState('loading')
+  const results = useMemo(() => rank(index, query), [index, query])
+  async function load() {
+    if (status === 'ready') return
+    setStatus('loading')
+    try {
+      const r = await fetch('/search-index.json')
+      if (!r.ok) throw new Error()
+      setIndex(await r.json())
+      setStatus('ready')
+    } catch {
+      setStatus('error')
+    }
+  }
+  function navigate(e) {
+    if (e.key === 'Escape') {
+      e.preventDefault()
+      close()
+      return
+    }
+    const input = dialog.current.querySelector('input')
+    const items = Array.from(dialog.current.querySelectorAll('#search-list a'))
+    if (e.key === 'Enter' && e.target === input && items.length) {
+      e.preventDefault()
+      items[0].click()
+      return
+    }
+    if (!['ArrowUp', 'ArrowDown'].includes(e.key)) return
+    e.preventDefault()
+    const i = items.indexOf(e.target)
+    const next = e.key === 'ArrowDown' ? items[i + 1] || items[0] : items[i - 1]
+    ;(next || input).focus({ preventScroll: true })
+    next?.scrollIntoView({ block: 'nearest' })
+  }
+  const heading =
+    status === 'loading'
+      ? 'Loading search…'
+      : status === 'error'
+        ? 'Search unavailable'
+        : normalize(query)
+          ? results.length + ' result' + (results.length === 1 ? '' : 's')
+          : 'Quick links'
+  return (
+    <dialog
+      id="find"
+      ref={dialog}
+      aria-label="Search Empower Health"
+      onKeyDown={navigate}
+      onClick={closeOnBackdrop}
+      onClose={() => setQuery('')}
+    >
+      <div className="search-top">
+        <Search size={24} />
+        <input
+          type="search"
+          autoComplete="off"
+          id="site-search"
+          aria-label="Search Empower Health"
+          placeholder="Search Empower Health"
+          aria-controls="search-list"
+          value={query}
+          onFocus={load}
+          onChange={(e) => {
+            setQuery(e.target.value)
+            dialog.current.querySelector('#search-list').scrollTop = 0
+          }}
+        />
+        <button className="icon" aria-label="Close search" onClick={close}>
+          <X size={22} />
+        </button>
+      </div>
+      <div className="search-heading overline" role="status">
+        {heading}
+      </div>
+      <div id="search-list">
+        {status === 'error' && (
+          <button onClick={load} className="outline">
+            Retry search
+          </button>
+        )}
+        {status === 'ready' && !results.length && (
+          <div className="empty">
+            <h3>No results for “{query.trim().slice(0, 80)}”</h3>
+            <p>Try a name or a topic like “microgrids” or “air quality”.</p>
+          </div>
+        )}
+        {results.map((r) => {
+          const Icon = icons[r.kind] || FileText
+          return (
+            <Internal href={r.url} key={r.url} onClick={close}>
+              <span className="disk">
+                <Icon size={19} />
+              </span>
+              <span>
+                <strong>{r.name}</strong>
+                <small>{r.kind}</small>
+              </span>
+              <ArrowUpRight size={18} />
+            </Internal>
+          )
+        })}
+      </div>
+    </dialog>
+  )
+}
 
 export default function Header() {
-  const [mobileMenuOpen, setMobileMenuOpen] = useState(false)
   const pathname = usePathname()
-
-  const isActive = (path) => {
-    if (path === '/') return pathname === '/'
-    return pathname.startsWith(path)
+  const active = activeLink(pathname)
+  const [menu, setMenu] = useState('')
+  const nav = useRef(),
+    mobile = useRef(),
+    find = useRef()
+  function close() {
+    setMenu('')
+    mobile.current?.close()
+    find.current?.close()
   }
-
-  // Check if current page is under Research section
-  const isResearchActive = () => {
-    return pathname.startsWith('/research')
+  function openSearch() {
+    setMenu('')
+    mobile.current.close()
+    find.current.showModal()
+    find.current.querySelector('input').focus({ preventScroll: true })
   }
-
-  // Check if current page is under Resources section
-  const isResourcesActive = () => {
-    return pathname.startsWith('/resources')
-  }
-
+  useEffect(() => {
+    function outside(e) {
+      if (!nav.current.contains(e.target)) setMenu('')
+    }
+    function shortcut(e) {
+      if (
+        e.key === '/' &&
+        !e.metaKey &&
+        !e.altKey &&
+        !e.ctrlKey &&
+        !e.target.closest('input,select,textarea,[contenteditable]') &&
+        !document.querySelector('dialog[open]')
+      ) {
+        e.preventDefault()
+        openSearch()
+      }
+      if (e.key === 'Escape') {
+        nav.current.querySelector('[aria-expanded=true]')?.focus()
+        setMenu('')
+      }
+    }
+    const wide = window.matchMedia('(min-width:991px)')
+    function resize() {
+      if (wide.matches) mobile.current.close()
+      setMenu('')
+    }
+    wide.addEventListener('change', resize)
+    document.addEventListener('keydown', shortcut)
+    document.addEventListener('pointerdown', outside)
+    document.addEventListener('focusin', outside)
+    return () => {
+      wide.removeEventListener('change', resize)
+      document.removeEventListener('keydown', shortcut)
+      document.removeEventListener('pointerdown', outside)
+      document.removeEventListener('focusin', outside)
+    }
+  }, [])
+  useEffect(() => {
+    close()
+  }, [pathname])
   return (
-    <header className="sticky top-0 z-50 w-full" style={{ background: '#0B5FA5', overflow: 'visible' }}>
-      
-      <div className="border-b shadow-sm" style={{ borderColor: 'var(--header-border)', overflow: 'visible' }}>
-        <div className="container px-4 md:px-6 lg:px-8" style={{ overflow: 'visible' }}>
-          {/* Main Header Row - Increased height for full logo visibility */}
-          <div 
-            className="flex items-center justify-between py-3 md:py-4"
-            style={{ minHeight: '100px', overflow: 'visible' }}
-          >
-            {/* LEFT SIDE: Clemson Seal + Text */}
-            <Link 
-              href="/" 
-              className="flex items-center gap-3 md:gap-4 no-underline group focus:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-[#0B5FA5] rounded-lg py-1.5"
-            >
-              {/* Clemson University Seal - Larger size */}
-              <div 
-                className="relative flex-shrink-0 w-[68px] h-[68px] md:w-[80px] md:h-[80px] lg:w-[90px] lg:h-[90px] rounded-full flex items-center justify-center transition-all duration-200 ease-out group-hover:scale-[1.02]"
-                style={{
-                  background: '#ffffff',
-                  border: '1px solid rgba(255,255,255,0.5)',
-                  boxShadow: '0 2px 10px rgba(0,0,0,0.15)',
-                  padding: '5px',
+    <>
+      <header id="mast">
+        <div className="wrap identities">
+          <Internal className="brand" href="/" aria-label="Clemson University, Empower Health home">
+            <img src="/images/identity/paw.webp" width="58" height="58" alt="" />
+            <span>
+              <b>Clemson University</b>
+              <small>Department of Sociology, Anthropology &amp; Criminal Justice</small>
+            </span>
+          </Internal>
+          <Internal className="initiative" href="/about" aria-label="About Empower Health">
+            <span>Empower Health</span>
+            <img src="/images/identity/mark.webp" width="56" height="56" alt="" />
+          </Internal>
+        </div>
+        <div className="nav-band">
+          <div className="wrap mast-inner">
+            <nav aria-label="Main navigation" ref={nav}>
+              {links.map(([name, path, items]) => {
+                const id = path.slice(1),
+                  current = active === path
+                return (
+                  <div
+                    key={name}
+                    className={'navitem' + (current ? ' current' : '')}
+                    onFocus={() => {
+                      if (menu && menu !== id) setMenu('')
+                    }}
+                  >
+                    {items ? (
+                      <>
+                        <button
+                          className="navlink"
+                          data-menu={id}
+                          aria-expanded={menu === id}
+                          aria-controls={'nav-' + id}
+                          onClick={() => setMenu(menu === id ? '' : id)}
+                          onKeyDown={(e) => {
+                            if (e.key === 'ArrowDown') {
+                              e.preventDefault()
+                              const list = e.currentTarget.nextElementSibling
+                              setMenu(id)
+                              requestAnimationFrame(() => list.querySelector('a')?.focus())
+                            }
+                          }}
+                        >
+                          {name}
+                          <ChevronDown size={16} />
+                        </button>
+                        <div className="drop" id={'nav-' + id} hidden={menu !== id}>
+                          <ContentLinks items={items} close={close} />
+                        </div>
+                      </>
+                    ) : (
+                      <Internal
+                        className="navlink"
+                        href={path}
+                        onClick={close}
+                        aria-current={current ? 'page' : undefined}
+                      >
+                        {name}
+                      </Internal>
+                    )}
+                  </div>
+                )
+              })}
+            </nav>
+            <div className="mobile-bar">
+              <button
+                data-hamburger=""
+                aria-label="Open menu"
+                aria-controls="navigation"
+                aria-haspopup="dialog"
+                onClick={() => {
+                  mobile.current.showModal()
+                  mobile.current.scrollTop = 0
                 }}
               >
-                <Image
-                  src="/images/clemson-paw-logo.jpg"
-                  alt="Clemson University seal"
-                  width={90}
-                  height={90}
-                  className="w-full h-full rounded-full"
-                  style={{
-                    objectFit: 'contain',
-                  }}
-                  priority
-                  unoptimized
-                />
-              </div>
-              
-              {/* Text Block */}
-              <div className="flex flex-col gap-0">
-                {/* Line 1: Clemson University - increased by one size step, responsive */}
-                <span 
-                  className="text-lg sm:text-xl md:text-2xl"
-                  style={{ 
-                    color: 'rgba(255,255,255,0.92)', 
-                    fontWeight: '600',
-                    letterSpacing: '0.01em',
-                    lineHeight: '1.2',
-                    whiteSpace: 'nowrap',
-                  }}
-                >
-                  Clemson University
-                </span>
-                
-                {/* Line 2: Department - increased by one size step */}
-                <span 
-                  className="hidden sm:block text-base md:text-lg"
-                  style={{ 
-                    color: '#ffffff', 
-                    fontWeight: '600',
-                    letterSpacing: '-0.01em',
-                    lineHeight: '1.25',
-                  }}
-                >
-                  Department of Sociology, Anthropology & Criminal Justice
-                </span>
-                
-                {/* Mobile: shorter department name - increased by one size step */}
-                <span 
-                  className="sm:hidden text-sm"
-                  style={{ 
-                    color: '#ffffff', 
-                    fontWeight: '600',
-                    lineHeight: '1.25',
-                  }}
-                >
-                  Sociology, Anthropology & Criminal Justice
-                </span>
-              </div>
-            </Link>
-
-            {/* RIGHT SIDE: Empower Health Title + Logo */}
-            <Link 
-              href="/" 
-              className="flex items-center gap-3 no-underline group focus:outline-none"
+                <Menu size={21} /> Menu
+              </button>
+              <Internal href="/research/thrusts">Research</Internal>
+              <Internal href="/research/publications">Publications</Internal>
+            </div>
+            <button
+              type="button"
+              className="top-search"
+              aria-label="Search website"
+              title="Search website  /"
+              aria-keyshortcuts="/"
+              aria-haspopup="dialog"
+              data-search=""
+              onClick={openSearch}
             >
-              <span
-                className="hidden sm:block text-lg md:text-xl lg:text-2xl"
-                style={{
-                  color: '#ffffff',
-                  fontWeight: '700',
-                  letterSpacing: '0.01em',
-                  lineHeight: '1.2',
-                  whiteSpace: 'nowrap',
-                }}
-              >
-                Empower Health
-              </span>
-              <div 
-                className="flex-shrink-0 rounded-full overflow-hidden p-0 border-0 shadow-none bg-transparent transition-transform duration-200 ease-out group-hover:scale-[1.04] w-[64px] h-[64px] sm:w-[72px] sm:h-[72px] md:w-[84px] md:h-[84px] lg:w-[100px] lg:h-[100px]"
-              >
-                <Image
-                  src="/images/empower-health-logo.png"
-                  alt="Empower Health logo"
-                  width={200}
-                  height={200}
-                  className="w-full h-full object-cover object-center block"
-                  priority
-                />
-              </div>
-            </Link>
+              <Search size={20} />
+              <span>Search</span>
+            </button>
           </div>
         </div>
-      </div>
-      
-      {/* Desktop Navigation Bar - Separate row, darker aqua background */}
-      <div className="hidden lg:block" style={{ background: '#0B8D94' }}>
-        <div className="container px-4 md:px-6 lg:px-8">
-          <nav className="flex items-center justify-end gap-6 py-2">
-              {/* About */}
-              <Link 
-                href="/" 
-                className="header-nav-item font-medium transition-colors relative nav-header-link"
-                style={{ 
-                  color: pathname === '/' ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                  textDecoration: pathname === '/' ? 'underline' : 'none',
-                  textDecorationColor: 'rgba(255,255,255,0.9)',
-                  textDecorationThickness: '2px',
-                  textUnderlineOffset: '4px'
-                }}
-              >
-                About
-              </Link>
-              
-              {/* Research Dropdown */}
-              <DropdownMenu>
-                <DropdownMenuTrigger asChild>
-                  <button
-                    className="header-nav-item font-medium bg-transparent nav-header-link inline-flex items-center gap-1 cursor-pointer border-0 outline-none"
-                    style={{ 
-                      color: isResearchActive() ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                      textDecoration: isResearchActive() ? 'underline' : 'none',
-                      textDecorationColor: 'rgba(255,255,255,0.9)',
-                      textDecorationThickness: '2px',
-                      textUnderlineOffset: '4px'
-                    }}
-                  >
-                    Research
-                    <ChevronDown className="h-3 w-3" />
-                  </button>
-                </DropdownMenuTrigger>
-                <DropdownMenuContent align="start" className="w-[240px] bg-white rounded-lg shadow-lg border" style={{ borderColor: 'var(--border)' }}>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/research/objectives"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] whitespace-nowrap cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Research Objectives
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/research/study-areas"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] whitespace-nowrap cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Study Areas
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/research/thrusts"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] whitespace-nowrap cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Thrusts
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/research/data"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] whitespace-nowrap cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Data
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/research/publications"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] whitespace-nowrap cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Publications
-                    </Link>
-                  </DropdownMenuItem>
-                </DropdownMenuContent>
-              </DropdownMenu>
-
-              {/* Resources Dropdown */}
-              <DropdownMenu>
-                <DropdownMenuTrigger asChild>
-                  <button
-                    className="header-nav-item font-medium bg-transparent nav-header-link inline-flex items-center gap-1 cursor-pointer border-0 outline-none"
-                    style={{ 
-                      color: isResourcesActive() ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                      textDecoration: isResourcesActive() ? 'underline' : 'none',
-                      textDecorationColor: 'rgba(255,255,255,0.9)',
-                      textDecorationThickness: '2px',
-                      textUnderlineOffset: '4px'
-                    }}
-                  >
-                    Resources
-                    <ChevronDown className="h-3 w-3" />
-                  </button>
-                </DropdownMenuTrigger>
-                <DropdownMenuContent align="start" className="w-[180px] bg-white rounded-lg shadow-lg border" style={{ borderColor: 'var(--border)' }}>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/resources"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      Resources
-                    </Link>
-                  </DropdownMenuItem>
-                  <DropdownMenuItem asChild>
-                    <Link
-                      href="/resources/news"
-                      className="block select-none rounded-md px-3 py-2 header-dropdown-item font-medium leading-none no-underline outline-none transition-colors hover:bg-[var(--surface)] cursor-pointer"
-                      style={{ color: 'var(--text)' }}
-                    >
-                      News
-                    </Link>
-                  </DropdownMenuItem>
-                </DropdownMenuContent>
-              </DropdownMenu>
-
-              {/* Our Team */}
-              <Link 
-                href="/our-team" 
-                className="header-nav-item font-medium transition-colors relative nav-header-link"
-                style={{ 
-                  color: isActive('/our-team') ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                  textDecoration: isActive('/our-team') ? 'underline' : 'none',
-                  textDecorationColor: 'rgba(255,255,255,0.9)',
-                  textDecorationThickness: '2px',
-                  textUnderlineOffset: '4px'
-                }}
-              >
-                Our Team
-              </Link>
-
-              {/* Search Icon */}
-              <Popover>
-                <PopoverTrigger asChild>
-                  <Button
-                    variant="ghost"
-                    size="icon"
-                    className="nav-header-link"
-                    style={{ color: 'var(--header-fg-muted)' }}
-                  >
-                    <Search className="h-5 w-5" />
-                    <span className="sr-only">Search</span>
-                  </Button>
-                </PopoverTrigger>
-                <PopoverContent className="w-80" align="end">
-                  <div className="space-y-2">
-                    <h4 className="font-semibold text-sm" style={{ color: 'var(--text)' }}>Search</h4>
-                    <Input
-                      type="search"
-                      placeholder="Search site..."
-                      className="w-full"
-                    />
-                  </div>
-                </PopoverContent>
-              </Popover>
-            </nav>
+      </header>
+      <dialog id="navigation" aria-label="Main menu" ref={mobile} onClick={closeOnBackdrop}>
+        <div className="mobile-top">
+          <Internal href="/" className="signature" onClick={close}>
+            <img src="/images/identity/mark.webp" width="44" height="44" alt="" />
+            Empower Health
+          </Internal>
+          <button className="icon" aria-label="Close menu" onClick={close}>
+            <X size={22} />
+          </button>
         </div>
-      </div>
-
-      {/* Mobile Menu Button - Fixed position on tablet/mobile */}
-      <div className="lg:hidden fixed right-4 z-50 flex items-center gap-2" style={{ top: 'calc(6px + 28px)' }}>
-        <Popover>
-          <PopoverTrigger asChild>
-            <Button
-              variant="ghost"
-              size="icon"
-              className="nav-header-link"
-              style={{ color: 'var(--header-fg-muted)', background: 'rgba(11, 95, 165, 0.9)' }}
-            >
-              <Search className="h-5 w-5" />
-              <span className="sr-only">Search</span>
-            </Button>
-          </PopoverTrigger>
-          <PopoverContent className="w-80" align="end">
-            <div className="space-y-2">
-              <h4 className="font-semibold text-sm" style={{ color: 'var(--text)' }}>Search</h4>
-              <Input
-                type="search"
-                placeholder="Search site..."
-                className="w-full"
-              />
-            </div>
-          </PopoverContent>
-        </Popover>
-
-        <Button
-          variant="ghost"
-          size="icon"
-          className="nav-header-link"
-          style={{ color: 'var(--header-fg)', background: 'rgba(11, 95, 165, 0.9)' }}
-          onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-        >
-          {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
-          <span className="sr-only">Toggle menu</span>
-        </Button>
-      </div>
-
-      {/* Mobile Navigation */}
-      {mobileMenuOpen && (
-        <div className="lg:hidden border-t" style={{ borderColor: 'var(--header-border)', background: '#0B5FA5' }}>
-          <nav className="container px-6 py-4 flex flex-col gap-4">
-            {/* About */}
-            <Link
-              href="/"
-              className="text-sm font-medium py-2"
-              style={{ 
-                color: pathname === '/' ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                textDecoration: pathname === '/' ? 'underline' : 'none',
-                textDecorationColor: '#39D6D6',
-                textDecorationThickness: '2px',
-                textUnderlineOffset: '4px'
-              }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              About
-            </Link>
-            
-            {/* Research */}
-            <div>
-              <div 
-                className="text-sm font-medium py-2"
-                style={{ 
-                  color: isResearchActive() ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                  textDecoration: isResearchActive() ? 'underline' : 'none',
-                  textDecorationColor: '#39D6D6',
-                  textDecorationThickness: '2px',
-                  textUnderlineOffset: '4px'
-                }}
-              >
-                Research
-              </div>
-              <div className="pl-4 flex flex-col gap-1">
-                <Link
-                  href="/research/objectives"
-                  className="text-sm py-2 whitespace-nowrap"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Research Objectives
-                </Link>
-                <Link
-                  href="/research/study-areas"
-                  className="text-sm py-2 whitespace-nowrap"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Study Areas
-                </Link>
-                <Link
-                  href="/research/thrusts"
-                  className="text-sm py-2 whitespace-nowrap"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Thrusts
-                </Link>
-                <Link
-                  href="/research/data"
-                  className="text-sm py-2 whitespace-nowrap"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Data
-                </Link>
-                <Link
-                  href="/research/publications"
-                  className="text-sm py-2 whitespace-nowrap"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Publications
-                </Link>
-              </div>
-            </div>
-            
-            {/* Resources */}
-            <div>
-              <div 
-                className="text-sm font-medium py-2"
-                style={{ 
-                  color: isResourcesActive() ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                  textDecoration: isResourcesActive() ? 'underline' : 'none',
-                  textDecorationColor: '#39D6D6',
-                  textDecorationThickness: '2px',
-                  textUnderlineOffset: '4px'
-                }}
-              >
-                Resources
-              </div>
-              <div className="pl-4 flex flex-col gap-1">
-                <Link
-                  href="/resources"
-                  className="text-sm py-2"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  Resources
-                </Link>
-                <Link
-                  href="/resources/news"
-                  className="text-sm py-2"
-                  style={{ color: 'var(--header-fg-subtle)' }}
-                  onClick={() => setMobileMenuOpen(false)}
-                >
-                  News
-                </Link>
-              </div>
-            </div>
-            
-            {/* Our Team */}
-            <Link
-              href="/our-team"
-              className="text-sm font-medium py-2"
-              style={{ 
-                color: isActive('/our-team') ? 'var(--header-fg)' : 'var(--header-fg-muted)',
-                textDecoration: isActive('/our-team') ? 'underline' : 'none',
-                textDecorationColor: '#39D6D6',
-                textDecorationThickness: '2px',
-                textUnderlineOffset: '4px'
-              }}
-              onClick={() => setMobileMenuOpen(false)}
-            >
-              Our Team
-            </Link>
-          </nav>
-        </div>
-      )}
-    </header>
+        <nav aria-label="Mobile navigation">
+          {links.map(([name, path, items]) =>
+            items ? (
+              <details key={name}>
+                <summary>
+                  {name}
+                  <ChevronDown size={19} />
+                </summary>
+                <ContentLinks items={items} close={close} />
+              </details>
+            ) : (
+              <Internal href={path} key={name} onClick={close}>
+                {name}
+                <ArrowRight size={19} />
+              </Internal>
+            ),
+          )}
+        </nav>
+        <button className="mobile-search" data-search="" onClick={openSearch}>
+          <Search size={19} /> Search Empower Health
+        </button>
+      </dialog>
+      <SiteSearch dialog={find} close={close} />
+    </>
   )
 }
